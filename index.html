@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lechon Baboy Orders</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-slate-900 text-white py-4 px-4 sm:px-6 shadow-sm">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3 sm:gap-4">
+      <div class="flex flex-col sm:flex-row items-center sm:items-center gap-3 sm:gap-3.5 w-full sm:w-auto min-w-0 text-center sm:text-left">
+        <div id="logo-frame" class="w-full sm:w-auto flex items-center justify-center shrink-0">
+          <img
+            id="brand-logo-img"
+            src=""
+            alt="Lechon Baboy Logo"
+            class="w-full sm:w-auto max-h-24 sm:max-h-14 sm:max-w-[220px] object-contain rounded-lg hidden"
+            onload="if (this.getAttribute('src')) { this.classList.remove('hidden'); document.getElementById('logo-placeholder-box').classList.add('hidden'); }"
+          />
+          <div
+            id="logo-placeholder-box"
+            class="w-full sm:w-auto h-16 sm:h-14 sm:min-w-[64px] px-4 rounded-xl bg-amber-400/15 border border-dashed border-amber-400/60 flex flex-col items-center justify-center text-center"
+          >
+            <span class="text-xs sm:text-[10px] font-extrabold uppercase tracking-wider text-amber-400 leading-none">LOGO</span>
+            <span class="text-[10px] sm:text-[9px] text-slate-300 mt-1 leading-none whitespace-nowrap">Auto Size</span>
+          </div>
+        </div>
+
+        <div class="min-w-0 w-full sm:w-auto">
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-amber-400 truncate">Native Lechon Baboy</h1>
+          <p class="text-xs sm:text-sm text-slate-300 truncate">Freshly roasted, delivered to your event</p>
+        </div>
+      </div>
+
+      <span class="bg-sky-500 text-white text-xs font-semibold px-3 py-1 rounded-full self-center sm:self-auto shrink-0">
+        24/7 Ordering
+      </span>
+    </div>
+  </header>
+
+  <!-- Hero Section with Google Drive Lechon Image & Placeholder -->
+  <section class="max-w-5xl mx-auto pt-6 px-4">
+    <div class="relative rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 shadow-sm">
+      <img
+        id="hero-lechon-img"
+        src="https://drive.google.com/thumbnail?id=1jxmhQ_qk0o4Y4n7P3-iOl6Bwjtd8zDN0&sz=w1200"
+        alt="Crispy golden Native Lechon Baboy ready for celebration"
+        class="w-full h-64 sm:h-80 object-cover hidden"
+        onload="this.classList.remove('hidden'); document.getElementById('hero-placeholder').classList.add('hidden');"
+      />
+
+      <div
+        id="hero-placeholder"
+        class="w-full h-64 sm:h-80 bg-gradient-to-br from-slate-900 via-slate-800 to-amber-950 flex flex-col items-center justify-center text-center px-6 border-2 border-dashed border-amber-400/50 rounded-2xl"
+      >
+        <div class="w-14 h-14 rounded-full bg-amber-400/15 border border-amber-400/40 flex items-center justify-center text-amber-300 mb-3">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Hero Image Showcase</span>
+        <p class="text-lg sm:text-xl font-bold text-white mt-1">Native Lechon Baboy</p>
+      </div>
+
+      <div class="bg-slate-900/90 text-white px-5 py-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 border-t border-slate-800">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">Signature Roast</span>
+          <h2 class="text-sm sm:text-base font-bold">Crispy Skin • Savory Herb Stuffing • Special Lechon Sauce</h2>
+        </div>
+        <span class="text-xs text-sky-300 font-medium">De Leche up to Super Jumbo</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="max-w-5xl mx-auto py-8 px-4 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+    <!-- Catalog Section -->
+    <section class="lg:col-span-2 bg-gradient-to-br from-slate-100 via-gray-100 to-slate-200 p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-sm h-fit">
+      <h2 class="bg-[#0f172a] text-white text-base sm:text-lg font-bold tracking-wide px-4 py-2.5 rounded-none mb-4 shadow-sm">
+        OUR LECHON PACKAGE
+      </h2>
+      <div id="catalog-grid" class="grid grid-cols-2 gap-3 sm:gap-4">
+        <div class="col-span-full text-center py-10 text-slate-500">Loading menu...</div>
+      </div>
+    </section>
+
+    <!-- Right Column: Checkout Form & Inquiry Form -->
+    <div class="space-y-6">
+
+      <!-- Checkout Form -->
+      <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+        <h2 class="text-lg font-bold text-slate-800 mb-4">2. Order & Delivery Details</h2>
+
+        <form id="order-form" class="space-y-4">
+          <div class="bg-amber-50 border border-amber-200 rounded-lg p-3 text-sm">
+            <div class="font-semibold text-slate-800" id="selected-label">No package selected</div>
+            <div class="text-amber-700 font-bold text-lg mt-1" id="selected-price">₱0</div>
+          </div>
+
+          <input type="hidden" id="lechonItem" required />
+          <input type="hidden" id="price" required />
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Full Name *</label>
+            <input type="text" id="customerName" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="Juan Dela Cruz" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Phone *</label>
+              <input type="tel" id="phone" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="0917 123 4567" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Email *</label>
+              <input type="email" id="email" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="juan@email.com" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Delivery Address *</label>
+            <textarea id="deliveryAddress" rows="2" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="House #, Street, Barangay, City"></textarea>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Event Date *</label>
+              <input type="date" id="eventDate" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Event Time *</label>
+              <input type="time" id="eventTime" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Proof of Payment (Optional)</label>
+            <input type="file" id="receiptFile" accept="image/*,.pdf" class="w-full text-xs text-slate-500 file:mr-3 file:py-1.5 file:px-3 file:rounded-md file:border-0 file:bg-sky-50 file:text-sky-700 hover:file:bg-sky-100" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Notes / Requests</label>
+            <input type="text" id="notes" class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="Extra sauce, chop into pieces, etc." />
+          </div>
+
+          <button type="submit" id="submit-btn" class="w-full bg-sky-500 hover:bg-sky-600 text-white font-bold py-2.5 rounded-lg transition disabled:opacity-50">
+            Place Order
+          </button>
+        </form>
+      </section>
+
+      <!-- Inquiry Form Section -->
+      <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+        <h2 class="bg-[#0f172a] text-white text-base font-bold tracking-wide px-4 py-2 rounded-none mb-4 shadow-sm">
+          FOR INQUIRY
+        </h2>
+
+        <form id="inquiry-form" class="space-y-3.5">
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Name *</label>
+            <input type="text" id="inqName" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="Your full name" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Contact Number *</label>
+            <input type="tel" id="inqPhone" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="0917 123 4567" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Email *</label>
+            <input type="email" id="inqEmail" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="you@email.com" />
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-600 mb-1">Message *</label>
+            <textarea id="inqMessage" rows="3" required class="w-full px-3 py-2 border rounded-lg text-sm focus:ring-2 focus:ring-sky-500 outline-none" placeholder="Ask about custom sizes, bulk orders, or delivery areas..."></textarea>
+          </div>
+
+          <button type="submit" id="inquiry-btn" class="w-full bg-[#0b7978] hover:bg-[#085e5d] text-white font-bold py-2.5 rounded-lg transition disabled:opacity-50">
+            Send Inquiry
+          </button>
+
+          <p id="inquiry-status" class="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg p-2.5 hidden text-center">
+            Inquiry sent! We will get back to you soon.
+          </p>
+        </form>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Confirmation Modal -->
+  <div id="confirm-modal" class="fixed inset-0 bg-slate-900/60 hidden items-center justify-center p-4 z-50">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 text-center shadow-xl">
+      <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-3 text-xl font-bold">✓</div>
+      <h3 class="text-xl font-bold text-slate-800">Order Confirmed!</h3>
+      <p class="text-sm text-slate-600 mt-2">Your Order ID is <span id="modal-order-id" class="font-bold text-slate-900"></span>.</p>
+      <p class="text-xs text-slate-500 mt-1">We have logged your order and generated your invoice.</p>
+      <a id="modal-invoice-link" href="#" target="_blank" class="mt-4 block w-full bg-amber-500 hover:bg-amber-600 text-white py-2 rounded-lg text-sm font-semibold transition">
+        View Invoice
+      </a>
+      <button onclick="closeModal()" class="mt-2 w-full bg-slate-900 text-white py-2 rounded-lg text-sm font-semibold hover:bg-slate-800">
+        Done
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // Replace with your deployed Google Apps Script Web App /exec URL
+    const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxT0GT58yTP53jZGSdrkJB80BVCeAOx7owISDWaAinqZeLDp1_7sZImJou5RL7WYxdSpw/exec";
+
+    const formatPHP = (num) =>
+      "₱" + Math.round(Number(num)).toLocaleString("en-PH", {
+        minimumFractionDigits: 0,
+        maximumFractionDigits: 0
+      });
+
+    const PACKAGE_BUTTON_STYLES = [
+      "bg-[#f27238] hover:bg-[#d95f28]",
+      "bg-[#fcb632] hover:bg-[#e5a11e]",
+      "bg-[#c32327] hover:bg-[#a31b1f]",
+      "bg-[#811638] hover:bg-[#65102b]",
+      "bg-[#0b7978] hover:bg-[#085e5d]"
+    ];
+
+    const CARD_BG_STYLES = [
+      "bg-[#F3B6B6]/45 hover:bg-[#F3B6B6]/65 border-[#e39b9b]",
+      "bg-[#FAEB95]/55 hover:bg-[#FAEB95]/75 border-[#e5d472]",
+      "bg-[#F3B6B6]/45 hover:bg-[#F3B6B6]/65 border-[#e39b9b]",
+      "bg-[#F7D794]/50 hover:bg-[#F7D794]/70 border-[#e0be75]",
+      "bg-[#FDB773]/45 hover:bg-[#FDB773]/65 border-[#e39c56]",
+      "bg-[#A5D6A7]/45 hover:bg-[#A5D6A7]/65 border-[#84ba86]"
+    ];
+
+    function getPackageButtonStyle(pkgName, index) {
+      const key = (pkgName || "").toLowerCase();
+      if (key.includes("pamilya")) return "bg-[#f27238] hover:bg-[#d95f28]";
+      if (key.includes("barkada")) return "bg-[#fcb632] hover:bg-[#e5a11e]";
+      if (key.includes("reunion")) return "bg-[#c32327] hover:bg-[#a31b1f]";
+      if (key.includes("special")) return "bg-[#811638] hover:bg-[#65102b]";
+      if (key.includes("party")) return "bg-[#0b7978] hover:bg-[#085e5d]";
+      if (key.includes("bufff") || key.includes("buffet")) return "bg-[#c32327] hover:bg-[#a31b1f]";
+      if (key.includes("brown") || key.includes("chocolate")) return "bg-[#811638] hover:bg-[#65102b]";
+      return PACKAGE_BUTTON_STYLES[index % PACKAGE_BUTTON_STYLES.length];
+    }
+
+    function getCardBackgroundStyle(pkgName, index) {
+      const key = (pkgName || "").toLowerCase();
+      if (key.includes("pamilya")) return CARD_BG_STYLES[0];
+      if (key.includes("barkada")) return CARD_BG_STYLES[1];
+      if (key.includes("reunion")) return CARD_BG_STYLES[2];
+      if (key.includes("special")) return CARD_BG_STYLES[3];
+      if (key.includes("party")) return CARD_BG_STYLES[4];
+      if (key.includes("bufff") || key.includes("buffet")) return CARD_BG_STYLES[5];
+      return CARD_BG_STYLES[index % CARD_BG_STYLES.length];
+    }
+
+    async function apiGetCatalog() {
+      const res = await fetch(`${APPS_SCRIPT_URL}?action=catalog`);
+      if (!res.ok) throw new Error("Failed to reach catalog endpoint");
+      const data = await res.json();
+      if (!data.success) throw new Error(data.error || "Catalog fetch failed");
+      return data.catalog || [];
+    }
+
+    async function apiPost(action, payload) {
+      const res = await fetch(APPS_SCRIPT_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ action, payload })
+      });
+      if (!res.ok) throw new Error("Network error submitting " + action);
+      const data = await res.json();
+      if (!data.success) throw new Error(data.error || "Server error on " + action);
+      return data;
+    }
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      try {
+        const items = await apiGetCatalog();
+        renderCatalog(items);
+      } catch (err) {
+        document.getElementById("catalog-grid").innerHTML =
+          `<div class="col-span-full text-center py-10 text-red-600 text-sm">Could not load menu: ${err.message}</div>`;
+      }
+    });
+
+    function renderCatalog(items) {
+      const grid = document.getElementById("catalog-grid");
+      grid.innerHTML = "";
+      items.forEach((item, index) => {
+        const btnColorClass = getPackageButtonStyle(item.pkg, index);
+        const cardBgClass = getCardBackgroundStyle(item.pkg, index);
+        const card = document.createElement("div");
+        card.className = `${cardBgClass} p-3.5 sm:p-5 rounded-xl border transition shadow-sm flex flex-col justify-between gap-3`;
+        card.innerHTML = `
+          <div>
+            <button
+              type="button"
+              class="package-btn w-full ${btnColorClass} text-white text-sm sm:text-base font-bold py-2 sm:py-2.5 px-3 rounded-xl shadow-sm transition active:scale-[0.99] text-center"
+            >
+              ${item.pkg}
+            </button>
+
+            <div class="mt-3 divide-y divide-slate-300/70 text-xs sm:text-sm">
+              <div class="py-1.5 flex items-center justify-between gap-2">
+                <span class="text-slate-600 font-medium">Size</span>
+                <span class="font-bold uppercase text-slate-900 text-right">${item.size}</span>
+              </div>
+              <div class="py-1.5 flex items-center justify-between gap-2">
+                <span class="text-slate-600 font-medium">Weight</span>
+                <span class="font-semibold text-slate-900 text-right">${item.weight} kg</span>
+              </div>
+              <div class="py-1.5 flex items-center justify-between gap-2">
+                <span class="text-slate-600 font-medium">Serves</span>
+                <span class="font-semibold text-slate-900 text-right">${item.serving} pax</span>
+              </div>
+              <div class="py-1.5 flex items-center justify-between gap-2">
+                <span class="text-slate-600 font-medium">Price</span>
+                <span class="font-bold text-slate-900 text-sm sm:text-base text-right">${formatPHP(item.price)}</span>
+              </div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="select-btn w-full text-xs sm:text-sm font-bold bg-gray-200 hover:bg-gray-300 text-black py-2 px-3 rounded-lg transition text-center"
+          >
+            Select Package
+          </button>
+        `;
+        const pkgBtn = card.querySelector(".package-btn");
+        const selectBtn = card.querySelector(".select-btn");
+        pkgBtn.onclick = () => selectItem(item);
+        selectBtn.onclick = () => selectItem(item);
+        grid.appendChild(card);
+      });
+    }
+
+    function selectItem(item) {
+      document.getElementById("lechonItem").value = item.label;
+      document.getElementById("price").value = item.price;
+      document.getElementById("selected-label").textContent = item.label;
+      document.getElementById("selected-price").textContent = formatPHP(item.price);
+    }
+
+    document.getElementById("order-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const lechonItem = document.getElementById("lechonItem").value;
+      if (!lechonItem) {
+        alert("Please select a Lechon package first.");
+        return;
+      }
+
+      const btn = document.getElementById("submit-btn");
+      btn.disabled = true;
+      btn.textContent = "Submitting...";
+
+      try {
+        const fileInput = document.getElementById("receiptFile");
+        let receiptBase64 = "";
+        let receiptName = "";
+
+        if (fileInput.files.length > 0) {
+          const file = fileInput.files[0];
+          receiptName = file.name;
+          receiptBase64 = await toBase64(file);
+        }
+
+        const urlParams = new URLSearchParams(window.location.search);
+
+        const payload = {
+          customerName: document.getElementById("customerName").value,
+          email: document.getElementById("email").value,
+          phone: document.getElementById("phone").value,
+          deliveryAddress: document.getElementById("deliveryAddress").value,
+          eventDate: document.getElementById("eventDate").value,
+          eventTime: document.getElementById("eventTime").value,
+          lechonItem: lechonItem,
+          price: Number(document.getElementById("price").value),
+          notes: document.getElementById("notes").value,
+          receiptBase64: receiptBase64,
+          receiptName: receiptName,
+          psid: urlParams.get("psid") || ""
+        };
+
+        const res = await apiPost("order", payload);
+        document.getElementById("modal-order-id").textContent = res.orderId;
+        document.getElementById("modal-invoice-link").href = res.invoiceUrl;
+        document.getElementById("confirm-modal").classList.remove("hidden");
+        document.getElementById("confirm-modal").classList.add("flex");
+        document.getElementById("order-form").reset();
+        document.getElementById("selected-label").textContent = "No package selected";
+        document.getElementById("selected-price").textContent = "₱0";
+      } catch (err) {
+        alert("Error placing order: " + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Place Order";
+      }
+    });
+
+    document.getElementById("inquiry-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById("inquiry-btn");
+      const statusEl = document.getElementById("inquiry-status");
+
+      btn.disabled = true;
+      btn.textContent = "Sending...";
+      statusEl.classList.add("hidden");
+
+      try {
+        const inquiryPayload = {
+          name: document.getElementById("inqName").value,
+          phone: document.getElementById("inqPhone").value,
+          email: document.getElementById("inqEmail").value,
+          message: document.getElementById("inqMessage").value
+        };
+
+        await apiPost("inquiry", inquiryPayload);
+        document.getElementById("inquiry-form").reset();
+        statusEl.classList.remove("hidden");
+      } catch (err) {
+        alert("Error sending inquiry: " + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Send Inquiry";
+      }
+    });
+
+    const toBase64 = (file) => new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.readAsDataURL(file);
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = reject;
+    });
+
+    function closeModal() {
+      document.getElementById("confirm-modal").classList.add("hidden");
+      document.getElementById("confirm-modal").classList.remove("flex");
+    }
+  </script>
+</body>
+</html>
