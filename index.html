@@ -9,7 +9,8 @@
 <body class="bg-slate-50 text-slate-800 font-sans">
 
   <!-- Header -->
-  <header class="bg-slate-900 text-white py-4 px-4 sm:px-6 shadow-sm">
+    <!-- Header -->
+  <header class="bg-[#654D3E] text-white py-4 px-4 sm:px-6 shadow-sm">
     <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3 sm:gap-4">
       <div class="flex flex-col sm:flex-row items-center sm:items-center gap-3 sm:gap-3.5 w-full sm:w-auto min-w-0 text-center sm:text-left">
         <div id="logo-frame" class="w-full sm:w-auto flex items-center justify-center shrink-0">
@@ -25,13 +26,13 @@
             class="w-full sm:w-auto h-16 sm:h-14 sm:min-w-[64px] px-4 rounded-xl bg-amber-400/15 border border-dashed border-amber-400/60 flex flex-col items-center justify-center text-center"
           >
             <span class="text-xs sm:text-[10px] font-extrabold uppercase tracking-wider text-amber-400 leading-none">LOGO</span>
-            <span class="text-[10px] sm:text-[9px] text-slate-300 mt-1 leading-none whitespace-nowrap">Auto Size</span>
+            <span class="text-[10px] sm:text-[9px] text-slate-200 mt-1 leading-none whitespace-nowrap">Auto Size</span>
           </div>
         </div>
 
         <div class="min-w-0 w-full sm:w-auto">
-          <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-amber-400 truncate">Delicious Lechon Baboy</h1>
-          <p class="text-xs sm:text-sm text-slate-300 truncate">Freshly roasted, delivered to your event</p>
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-amber-400 truncate">Native Lechon Baboy</h1>
+          <p class="text-xs sm:text-sm text-slate-200 truncate">Freshly roasted, delivered to your event</p>
         </div>
       </div>
 
@@ -40,6 +41,7 @@
       </span>
     </div>
   </header>
+
 
   <!-- Hero Section with Google Drive Lechon Image & Placeholder -->
   <section class="max-w-5xl mx-auto pt-6 px-4">
@@ -80,12 +82,14 @@
 
     <!-- Catalog Section -->
     <section class="lg:col-span-2 bg-gradient-to-br from-slate-100 via-gray-100 to-slate-200 p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-sm h-fit">
-      <h2 class="bg-[#0f172a] text-white text-base sm:text-lg font-bold tracking-wide px-4 py-2.5 rounded-none mb-4 shadow-sm">
+     <h2 class="bg-[#0f172a] text-white text-base sm:text-lg font-bold tracking-wide px-4 py-2.5 rounded-none mb-4 shadow-sm">
         OUR LECHON PACKAGE
       </h2>
+
       <div id="catalog-grid" class="grid grid-cols-2 gap-3 sm:gap-4">
         <div class="col-span-full text-center py-10 text-slate-500">Loading menu...</div>
       </div>
+   
     </section>
 
     <!-- Right Column: Checkout Form & Inquiry Form -->
@@ -93,8 +97,10 @@
 
       <!-- Checkout Form -->
       <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
-        <h2 class="text-lg font-bold text-slate-800 mb-4">2. Order & Delivery Details</h2>
-
+       <h2 class="bg-[#0f172a] text-white text-base sm:text-lg font-bold tracking-wide px-4 py-2.5 rounded-none mb-4 shadow-sm">
+        YOUR ORDER DETAILS: Prices are subject to change without prior notice.
+      </h2>      
+         
         <form id="order-form" class="space-y-4">
           <div class="bg-amber-50 border border-amber-200 rounded-lg p-3 text-sm">
             <div class="font-semibold text-slate-800" id="selected-label">No package selected</div>
@@ -207,6 +213,37 @@
       </button>
     </div>
   </div>
+
+    <!-- Footer -->
+   <!-- Footer -->
+  <footer class="bg-[#654D3E] text-slate-200 border-t border-[#4e3b2f] mt-8">
+       <div class="min-w-0 w-full sm:w-auto">
+         
+          <p class="text-xs sm:text-sm text-slate-300 truncate">Prices are subject to change without prior notice.</p>
+        </div>
+
+
+    <div class="max-w-5xl mx-auto py-6 px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+         <div class="mt-2 flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1 text-xs text-slate-100">
+          <a href="tel:+639171234567" class="hover:text-amber-400 transition">📞 0928 4267523</a>
+          <a href="mailto:orders@nativelechonbaboy.com" class="hover:text-amber-400 transition">✉️ meconlineshop@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center sm:justify-end gap-4 text-xs">
+        <a href="#catalog-grid" class="hover:text-amber-400 transition">Packages</a>
+        <a href="#order-form" class="hover:text-amber-400 transition">Order Form</a>
+        <a href="#inquiry-form" class="hover:text-amber-400 transition">Inquiry</a>
+      </div>
+    </div>
+
+    <div class="border-t border-[#4e3b2f] py-3 px-4 text-center text-[11px] text-slate-200/75">
+      &copy; <span id="footer-year">2026</span> PasaBUY: Lechon Baboy. All rights reserved.
+    </div>
+  </footer>
+
+
 
   <script>
     // Replace with your deployed Google Apps Script Web App /exec URL
@@ -329,7 +366,7 @@
             type="button"
             class="select-btn w-full text-xs sm:text-sm font-bold bg-gray-200 hover:bg-gray-300 text-black py-2 px-3 rounded-lg transition text-center"
           >
-            Select Package
+            ORDER NOW.
           </button>
         `;
         const pkgBtn = card.querySelector(".package-btn");
